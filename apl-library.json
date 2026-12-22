@@ -1,0 +1,20 @@
+{
+  "name": "multiline",
+  "package": "multiline",
+  "version": "1.0.0",
+  "title": "مكتبة multiline للغة APL",
+  "description": "مكتبة multiline للغة APL. كلمات عربية للغة APL تلف حزمة multiline.",
+  "entry": "multiline_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "multiline"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "multiline"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-multiline"
+}
