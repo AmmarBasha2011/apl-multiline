@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة multiline للغة APL
 
 مكتبة multiline للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `multiline`.
